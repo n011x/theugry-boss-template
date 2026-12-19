@@ -9,8 +9,9 @@
 4. Работайте по 3-проходному пайплайну из [AGENTS.md](AGENTS.md) и глобального скила `minecraft-boss-blockbench`, используя готовые инструменты в [tools/blockbench/README.md](tools/blockbench/README.md).
 
 ## Структура
-- `docs/` — дизайн, способности, тайминги и журнал решений.
+- `.agents/skills/minecraft-boss-blockbench/SKILL.md` — встроенный агентский скил с полной 3-проходной методологией Blockbench + GeckoLib 4 (автоматически подхватывается после клонирования).
+- `docs/` — дизайн, способности, тайминги, журнал решений и [гайд по UV и отрисовке pixel-art](docs/PAINTING_AND_UV_GUIDE.md).
 - `art/references/` — неизменяемые оригинальные концепт-арты.
 - `art/workbench/v0.N/` — иммутабельные итерации `.bbmodel`, текстур, `masks/`, `RIG.md` и `review/` рендеров.
 - `art/exports/` — провалидированные игровые ассеты GeckoLib (`.geo.json`, `.animation.json`, `textures/`, `vfx/`).
-- `tools/blockbench/` — 4 готовых скрипта для ускорения сборки, рендер-аудита 1:1, проверки масок и коллизий.
+- `tools/blockbench/` — 5 готовых скриптов без внешних зависимостей для тангенциальной сборки, отрисовки AO-атласа и масок, 1:1 рендер-аудита, проверки масок и коллизий.
